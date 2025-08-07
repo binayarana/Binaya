@@ -1,2 +1,2 @@
-# Binaya
+# Binayarana
 share analysis
